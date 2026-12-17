@@ -1,0 +1,71 @@
+{
+  "todos": [
+    {
+      "id": "2b91",
+      "userId": "u_gouthami",
+      "text": "giraffee",
+      "done": false
+    },
+    {
+      "id": "217a",
+      "userId": "u_gouthami",
+      "text": "rabbit"
+    },
+    {
+      "id": "c0e5",
+      "userId": "u_gouthami",
+      "text": "zip"
+    },
+    {
+      "id": "6498",
+      "userId": "u_gouthami",
+      "text": "Gouthami"
+    },
+    {
+      "id": "e9ea",
+      "userId": "u_gouthami",
+      "text": "Apple"
+    },
+    {
+      "id": "214a",
+      "userId": "u_gouthami",
+      "text": "GORILLA"
+    },
+    {
+      "id": "d31d",
+      "userId": "u_gouthami",
+      "text": "Animal"
+    },
+    {
+      "text": "fgjhgjh",
+      "done": false,
+      "userId": "u_saigouthami",
+      "id": "p7h8cSMezLY"
+    },
+    {
+      "text": "jhghj",
+      "done": false,
+      "userId": "u_saigouthami",
+      "id": "tWYBwS9o5s8"
+    },
+    {
+      "text": "hghjh",
+      "done": false,
+      "userId": "u_saigouthami",
+      "id": "UGQ3Sh57b1I"
+    },
+    {
+      "text": "aaaaaaaaaaaaa",
+      "done": false,
+      "userId": "u_aishwarya",
+      "id": "VkD929LS9Js"
+    },
+    {
+      "text": "aaaaaaaaaa",
+      "done": false,
+      "userId": "u_aishwarya",
+      "id": "WNiz7bgoqJ4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
